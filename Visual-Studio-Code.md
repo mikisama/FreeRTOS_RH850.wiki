@@ -1,6 +1,6 @@
 ### Visual Studio Code
 
-1. Install VSCode.
+1. Install [VSCode](https://code.visualstudio.com).
 2. Start VSCode and install [C/C++ extension](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools).
 3. Open project directory `(File->Open Folder ...)`.
 4. Edit `.vscode/task.json`.

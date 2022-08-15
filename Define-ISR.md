@@ -12,7 +12,7 @@
         /* code for 0x4b interrupt */
     }
     ```
-2. Add ISR functions to `FreeRTOS/sample/ISRHandler.c`
+2. Add ISR functions to `FreeRTOS_RH850/sample/ISRHandler.c`
     ```c
     void vISRHandler(unsigned long eiic)
     {
