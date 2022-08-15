@@ -18,6 +18,9 @@
     ```
 3. Import `FreeRTOS_RH850_Eclipse_Build` to Eclipse workspace `(File->Import->General->Existing Projects into Workspace ...)`.
 
+![build](images/eclipse_generate.webp)
+![build](images/eclipse_build.webp)
+
 Your workspace is ready!
 
 `Ctrl+B` is the shortcut for building.

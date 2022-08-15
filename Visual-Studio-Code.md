@@ -14,6 +14,8 @@
     ```
 5. Run VSCode task `(Terminal->Run Task->CMake Generate->GCC->Debug)`.
 
+![build](images/vscode_build.webp)
+
 Your workspace is ready!
 
 `Terminal->Run Task->` and the `Build`, `Clean`, `Erase` and `Download` development commands are available.
