@@ -15,6 +15,7 @@
 5. Run VSCode task `(Terminal->Run Task->CMake Generate->GCC->Debug)`.
 
 ![build](images/vscode_build.webp)
+![intelligent](images/vscode_intelligent.webp)
 
 Your workspace is ready!
 
