@@ -27,7 +27,7 @@
     ```c
     #define configCPU_CLOCK_HZ                    (80000000U)
     ```
-4. Setup OSTM0 in `FreeRTOS_RH850/freertos/portable/GCC/RH850/port.c` (GCC for example)
+4. Setup OSTMx in `FreeRTOS_RH850/freertos/portable/GCC/RH850/port.c` (GCC and OSTM0 for example)
     ```c
     void vPortSetupTimerInterrupt(void)
     {
@@ -41,7 +41,7 @@
         /*    make the frequency of OSTM0 as `configTICK_RATE_HZ` */
     }
     ```
-5. Setup TAUx in `FreeRTOS_RH850/sample/tests/IntQueueTimer.c` (TAUJ for example)
+5. Setup TAUxy in `FreeRTOS_RH850/sample/tests/IntQueueTimer.c` (TAUJ0 for example)
     ```c
     void vInitialiseTimerForIntQueueTest(void)
     {
@@ -59,7 +59,7 @@
 
         /* 3. Make the period of timer 0 slightly longer than the period of timer 1 */
 
-        /* 4. start the two timers of TAUJ */
+        /* 4. start the two timers of TAUJ0 */
     }
 
     void INTTAUJ0I0_IRQHandler(void)
