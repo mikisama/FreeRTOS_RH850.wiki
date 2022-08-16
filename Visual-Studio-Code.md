@@ -24,4 +24,6 @@ Your workspace is ready!
 
 ### Limit
 
-Currently, VSCode has better support GCC's `compile_commands.json`.
+Currently, VSCode has better intelligent hints support for GCC.
+
+Using other toolchains may require manually editing the `c_cpp_properties.json` for better intelligent hints support.

@@ -27,4 +27,6 @@ Your workspace is ready!
 
 ### Limit
 
-Currently, Eclipse has better support GCC's `compile_commands.json`.
+Currently, Eclipse IDE has better intelligent hints support for GCC.
+
+Using other toolchains may require manually add include paths and symbols for better intelligent hints support.
